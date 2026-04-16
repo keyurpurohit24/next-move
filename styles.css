@@ -1,0 +1,15 @@
+/* Next Move - Arrow Styles */
+
+.next-move-arrow {
+  pointer-events: none !important;
+  z-index: 9998 !important;
+  position: absolute !important;
+}
+
+.next-move-arrow * {
+  pointer-events: none !important;
+}
+
+.next-move-arrow svg {
+  overflow: visible;
+}
